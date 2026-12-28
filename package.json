@@ -1,0 +1,18 @@
+{
+  "name": "coop-core-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Room-code WebSocket relay for Coop Core browser co-op.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
